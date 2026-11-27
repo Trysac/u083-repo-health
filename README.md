@@ -1,7 +1,6 @@
 # repo-health
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-repo-health)](https://pypi.org/project/trysac-repo-health/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-repo-health)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u083-repo-health/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u083-repo-health/actions/workflows/ci.yml)
 
 Score a local repository checkout on docs, tests, CI, security and maintenance with ten weighted offline checks and a grade
@@ -12,10 +11,12 @@ Maintainers of many repositories cannot tell at a glance which ones lack a licen
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-repo-health
+pip install "git+https://github.com/Trysac/u083-repo-health"
 # or
-uv add trysac-repo-health
+uv add "git+https://github.com/Trysac/u083-repo-health"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
