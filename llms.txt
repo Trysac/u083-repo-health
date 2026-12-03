@@ -11,5 +11,6 @@
 
 ## Optional
 
+- [Agent skill](skill/repo-health/SKILL.md): SKILL.md with check rules and a standalone scorer script
 - [Stack](docs/STACK.md): tools used and discarded
 - [Project](docs/PROJECT.md): objective, scope and effort record

@@ -50,6 +50,10 @@ Checks and weights: DOC001 README with at least 100 words (10); DOC002 license f
 
 Limits: files larger than `max_file_bytes` are never read; more than `max_files` files raises `too_many_files`; symlinks are not followed. Timestamps must be timezone-aware.
 
+## Agent skill
+
+The folder [`skill/repo-health/`](skill/repo-health/SKILL.md) packages the ten checks as an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. Copy it into your agent's skills directory. It runs on its own: `scripts/repo_health.py` is a standalone, standard-library copy of the scorer, so nothing needs to be installed. It makes no network calls and never runs git; the git-based checks use the tracked-file list and last commit time that you pass with `--tracked-files` and `--last-commit`, and are skipped without them.
+
 ## Why not OpenSSF Scorecard
 
 Scorecard analyses repositories through the hosting API and focuses on supply-chain security. repo-health works offline on any checkout, covers documentation and maintenance as well, and has no dependencies.
